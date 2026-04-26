@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/git-pkgs/forge/internal/cli"
+	"github.com/0xDevNinja/omniforge/internal/cli"
 )
 
 func main() {

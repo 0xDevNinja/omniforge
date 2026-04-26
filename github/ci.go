@@ -2,7 +2,7 @@ package github
 
 import (
 	"context"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"io"
 	"net/http"
 

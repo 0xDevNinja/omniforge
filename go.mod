@@ -1,4 +1,4 @@
-module github.com/git-pkgs/forge
+module github.com/0xDevNinja/omniforge
 
 go 1.26
 

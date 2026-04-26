@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 func TestBitbucketNotificationsNotSupported(t *testing.T) {

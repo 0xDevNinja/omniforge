@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"io"
 	"net/http"
 	"time"

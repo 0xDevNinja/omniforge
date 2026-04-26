@@ -3,7 +3,7 @@ package github
 import (
 	"context"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 func (f *gitHubForge) GetRateLimit(ctx context.Context) (*forge.RateLimit, error) {

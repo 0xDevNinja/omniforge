@@ -5,7 +5,7 @@ import (
 	"crypto/rand"
 	"encoding/base64"
 	"fmt"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"net/http"
 
 	"github.com/google/go-github/v82/github"

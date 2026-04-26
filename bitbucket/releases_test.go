@@ -3,7 +3,7 @@ package bitbucket
 import (
 	"context"
 	"errors"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"testing"
 )
 

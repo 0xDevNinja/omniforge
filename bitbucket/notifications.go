@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 type bitbucketNotificationService struct{}

@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	gitlab "gitlab.com/gitlab-org/api/client-go"
 )
 

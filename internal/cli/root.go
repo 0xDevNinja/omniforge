@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"os"
 
-	forges "github.com/git-pkgs/forge"
-	"github.com/git-pkgs/forge/internal/config"
-	"github.com/git-pkgs/forge/internal/output"
-	"github.com/git-pkgs/forge/internal/resolve"
+	forges "github.com/0xDevNinja/omniforge"
+	"github.com/0xDevNinja/omniforge/internal/config"
+	"github.com/0xDevNinja/omniforge/internal/output"
+	"github.com/0xDevNinja/omniforge/internal/resolve"
 	"github.com/spf13/cobra"
 )
 

@@ -7,7 +7,7 @@ import (
 	"strings"
 
 	"code.gitea.io/sdk/gitea"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 const ownerRepoParts = 2

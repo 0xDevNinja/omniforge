@@ -6,7 +6,7 @@ import (
 	"io"
 	"net/http"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 
 	"code.gitea.io/sdk/gitea"
 )

@@ -5,7 +5,7 @@ import (
 	"net/http"
 
 	"code.gitea.io/sdk/gitea"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 func convertGiteaReaction(r *gitea.Reaction) forge.Reaction {

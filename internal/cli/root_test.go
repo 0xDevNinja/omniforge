@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	forges "github.com/git-pkgs/forge"
+	forges "github.com/0xDevNinja/omniforge"
 )
 
 func TestNotSupportedWrapsError(t *testing.T) {

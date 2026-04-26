@@ -2,7 +2,7 @@ package bitbucket
 
 import (
 	"context"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"io"
 )
 

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 func TestGitLabCreateIssueRejectsAssignees(t *testing.T) {

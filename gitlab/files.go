@@ -3,7 +3,7 @@ package gitlab
 import (
 	"context"
 	"encoding/base64"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"net/http"
 
 	gitlab "gitlab.com/gitlab-org/api/client-go"

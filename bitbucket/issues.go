@@ -3,7 +3,7 @@ package bitbucket
 import (
 	"context"
 	"fmt"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"net/http"
 	"time"
 )

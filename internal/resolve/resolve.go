@@ -7,12 +7,12 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/git-pkgs/forge"
-	"github.com/git-pkgs/forge/bitbucket"
-	"github.com/git-pkgs/forge/gitea"
-	ghforge "github.com/git-pkgs/forge/github"
-	glforge "github.com/git-pkgs/forge/gitlab"
-	"github.com/git-pkgs/forge/internal/config"
+	"github.com/0xDevNinja/omniforge"
+	"github.com/0xDevNinja/omniforge/bitbucket"
+	"github.com/0xDevNinja/omniforge/gitea"
+	ghforge "github.com/0xDevNinja/omniforge/github"
+	glforge "github.com/0xDevNinja/omniforge/gitlab"
+	"github.com/0xDevNinja/omniforge/internal/config"
 )
 
 const ownerRepoParts = 2

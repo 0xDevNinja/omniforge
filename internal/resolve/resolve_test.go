@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/git-pkgs/forge/internal/config"
+	"github.com/0xDevNinja/omniforge/internal/config"
 )
 
 func TestMapSSHHost(t *testing.T) {

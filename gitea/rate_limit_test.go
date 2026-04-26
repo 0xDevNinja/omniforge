@@ -8,7 +8,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 func TestGiteaGetRateLimit(t *testing.T) {

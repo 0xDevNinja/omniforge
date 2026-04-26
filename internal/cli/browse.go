@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"strconv"
 
-	"github.com/git-pkgs/forge/internal/resolve"
+	"github.com/0xDevNinja/omniforge/internal/resolve"
 	"github.com/spf13/cobra"
 )
 

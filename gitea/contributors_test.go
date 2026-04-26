@@ -2,7 +2,7 @@ package gitea
 
 import (
 	"context"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"net/http"
 	"net/http/httptest"
 	"testing"

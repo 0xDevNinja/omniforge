@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 const maxDiffSize = 10 << 20 // 10 MB

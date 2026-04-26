@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 func TestBitbucketFilesNotSupported(t *testing.T) {

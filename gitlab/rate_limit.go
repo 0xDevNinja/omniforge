@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"time"
 
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 )
 
 func (f *gitLabForge) GetRateLimit(ctx context.Context) (*forge.RateLimit, error) {

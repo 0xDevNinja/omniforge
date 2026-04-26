@@ -3,7 +3,7 @@ package gitea
 import (
 	"context"
 	"encoding/base64"
-	forge "github.com/git-pkgs/forge"
+	forge "github.com/0xDevNinja/omniforge"
 	"net/http"
 
 	"code.gitea.io/sdk/gitea"
